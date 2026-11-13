@@ -14,4 +14,4 @@ GeoCalc is the geometry and event-search component of STKCraft. Its local web wo
 - [[API Reference]] — discover operations and HTTP endpoints.
 - [[Screenshots]] — the full workspace gallery.
 
-The workspace is under active development. Full NASA WebGeocalc option and HTTP parity have not been established. Refer to the [validation ledger](https://github.com/spacelibres/STKCraft-Geocalc/blob/main/docs/WGC_FEATURE_VERIFICATION.md) and [remaining gaps](https://github.com/spacelibres/STKCraft-Geocalc/blob/main/docs/STRICT_REMAINING_GAPS.md) for the current evidence.
+The workspace is under active development. The verified [0.2.2 GitHub Release](https://github.com/spacelibres/STKCraft-Geocalc/releases/tag/v0.2.2) includes the corresponding source and binary distributions. Full NASA WebGeocalc option and HTTP parity have not been established. Refer to the [validation ledger](https://github.com/spacelibres/STKCraft-Geocalc/blob/main/docs/WGC_FEATURE_VERIFICATION.md) and [remaining gaps](https://github.com/spacelibres/STKCraft-Geocalc/blob/main/docs/STRICT_REMAINING_GAPS.md) for the current evidence.
