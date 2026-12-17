@@ -1,7 +1,13 @@
 # Changelog
 
-The wiki tracks the corresponding GeoCalc release version. The screenshots
-in this section were captured from the 0.2.1 development build.
+## [0.2.3] - 2026-12-17
+
+### Added
+
+- Document bilingual presentation, pinned VI assets, screenshots and Webhook delivery verification separately from production rollout.
+
+
+The wiki tracks the corresponding GeoCalc release version. The gallery identifies new 0.2.3 presentation captures separately from earlier 0.2.1 development evidence.
 
 ## [0.2.2] - 2026-11-13
 

@@ -7,3 +7,5 @@ Choose a finder, load an example, inspect its condition and search window, then 
 During playback the scene retains the last complete position and trajectory frame while the next frame loads. A frame whose ET differs from the timeline is identified in the interface.
 
 Some field-of-view examples require spacecraft SPK, FK, CK, SCLK and IK kernels. Their example cards identify the required mission context.
+
+The embedded numerical-workflow capture records the earlier 0.2.1 development UI. See [current presentation screenshots](Screenshots#version-023-presentation) for the 0.2.3 bilingual design.

@@ -18,4 +18,4 @@ Open `http://127.0.0.1:3000/` and select an example in a calculator. For the ser
 
 The server binds to loopback and has no built-in authentication. Missing kernels or unavailable coverage produce errors. Instrument examples require their mission kernels and instrument ID.
 
-[![Workspace](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/01-workspace.jpg)](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/01-workspace.jpg)
+[![Workspace](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/geocalc-zh-dark.jpg)](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/geocalc-zh-dark.jpg)

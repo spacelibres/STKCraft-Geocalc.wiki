@@ -21,3 +21,11 @@ These images were captured from the local GeoCalc 0.2.1 development workspace. S
 ## API reference
 
 [![API reference](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/05-api-reference.jpg)](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/05-api-reference.jpg)
+
+## Version 0.2.3 presentation
+
+These captures show the local production build with Simplified Chinese and an official spacelibre palette. They demonstrate presentation rather than complete numerical parity.
+
+[![Workspace](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/geocalc-zh-dark.jpg)](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/geocalc-zh-dark.jpg)
+
+[![API reference](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/api-zh-dark.jpg)](https://raw.githubusercontent.com/wiki/spacelibres/STKCraft-Geocalc/images/api-zh-dark.jpg)

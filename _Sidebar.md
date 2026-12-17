@@ -8,3 +8,6 @@
 - [[NASA Comparison]]
 - [[API Reference]]
 - [[Screenshots]]
+
+- [Presentation and languages](Presentation)
+- [Webhook administration](Webhooks)
