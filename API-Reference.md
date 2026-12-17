@@ -8,4 +8,4 @@ Key endpoints are `GET /api/catalog`, `POST /api/calculate`, `POST /api/time`, `
 
 See [API.md](https://github.com/spacelibres/STKCraft-Geocalc/blob/main/docs/API.md), the [web workspace guide](https://github.com/spacelibres/STKCraft-Geocalc/blob/main/web/README.md), and [NAIF's API documentation](https://wgc2.jpl.nasa.gov:8443/webgeocalc/documents/api-info.html).
 
-See [presentation and languages](Presentation) for bilingual reference text and the preserved English API schemas.
+See [presentation and languages](Presentation) for multilingual reference text and the preserved English API schemas.

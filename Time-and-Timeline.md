@@ -8,4 +8,4 @@ The selected leap-second kernel governs accepted UTC conversions. UT1 and spacec
 
 The embedded numerical-workflow capture records the earlier 0.2.1 development UI. See [current presentation screenshots](Screenshots#version-023-presentation) for the 0.2.3 bilingual design.
 
-The 0.2.3 geometry and web-time registry lockfiles select STKCraft-time 0.2.5 for qualification. The compatible dependency range remains unchanged.
+The 0.2.4 geometry and web-time registry lockfiles select STKCraft-time 0.2.5 for qualification. The compatible dependency range remains unchanged.

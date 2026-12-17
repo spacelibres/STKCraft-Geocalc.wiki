@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.4] - 2026-12-18
+
+### Added
+
+- Document 22 locales, right-to-left presentation and a local browser capture.
+
 ## [0.2.3] - 2026-12-17
 
 ### Added
